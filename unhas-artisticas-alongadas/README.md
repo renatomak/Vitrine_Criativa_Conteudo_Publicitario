@@ -1,9 +1,37 @@
 # Referências de unhas artísticas alongadas
 
-Acervo com 52 imagens, preservadas individualmente:
+Acervo atual com 33 imagens. A lista abaixo reflete os arquivos presentes na pasta.
 
-- `unhas-artisticas-alongadas-001.png` a `018.png`: coleção original.
-- `unhas-artisticas-alongadas-001-realista-v2.png` a `018-realista-v2.png`: versões realistas.
-- `unhas-artisticas-alongadas-019.png` a `034.png`: novas referências incorporadas em 7 de setembro de 2026.
-
-As versões realistas mantêm a numeração original para facilitar a comparação.
+- [unhas-artisticas-alongadas-001-realista-v2.png](unhas-artisticas-alongadas-001-realista-v2.png)
+- [unhas-artisticas-alongadas-002-realista-v2.png](unhas-artisticas-alongadas-002-realista-v2.png)
+- [unhas-artisticas-alongadas-003-realista-v2.png](unhas-artisticas-alongadas-003-realista-v2.png)
+- [unhas-artisticas-alongadas-004-realista-v2.png](unhas-artisticas-alongadas-004-realista-v2.png)
+- [unhas-artisticas-alongadas-005-realista-v2.png](unhas-artisticas-alongadas-005-realista-v2.png)
+- [unhas-artisticas-alongadas-006-realista-v2.png](unhas-artisticas-alongadas-006-realista-v2.png)
+- [unhas-artisticas-alongadas-007-realista-v2.png](unhas-artisticas-alongadas-007-realista-v2.png)
+- [unhas-artisticas-alongadas-008-realista-v2.png](unhas-artisticas-alongadas-008-realista-v2.png)
+- [unhas-artisticas-alongadas-009-realista-v2.png](unhas-artisticas-alongadas-009-realista-v2.png)
+- [unhas-artisticas-alongadas-010-realista-v2.png](unhas-artisticas-alongadas-010-realista-v2.png)
+- [unhas-artisticas-alongadas-011-realista-v2.png](unhas-artisticas-alongadas-011-realista-v2.png)
+- [unhas-artisticas-alongadas-012-realista-v2.png](unhas-artisticas-alongadas-012-realista-v2.png)
+- [unhas-artisticas-alongadas-013-realista-v2.png](unhas-artisticas-alongadas-013-realista-v2.png)
+- [unhas-artisticas-alongadas-014-realista-v2.png](unhas-artisticas-alongadas-014-realista-v2.png)
+- [unhas-artisticas-alongadas-016-realista-v2.png](unhas-artisticas-alongadas-016-realista-v2.png)
+- [unhas-artisticas-alongadas-017-realista-v2.png](unhas-artisticas-alongadas-017-realista-v2.png)
+- [unhas-artisticas-alongadas-018-realista-v2.png](unhas-artisticas-alongadas-018-realista-v2.png)
+- [unhas-artisticas-alongadas-019.png](unhas-artisticas-alongadas-019.png)
+- [unhas-artisticas-alongadas-020.png](unhas-artisticas-alongadas-020.png)
+- [unhas-artisticas-alongadas-021.png](unhas-artisticas-alongadas-021.png)
+- [unhas-artisticas-alongadas-022.png](unhas-artisticas-alongadas-022.png)
+- [unhas-artisticas-alongadas-023.png](unhas-artisticas-alongadas-023.png)
+- [unhas-artisticas-alongadas-024.png](unhas-artisticas-alongadas-024.png)
+- [unhas-artisticas-alongadas-025.png](unhas-artisticas-alongadas-025.png)
+- [unhas-artisticas-alongadas-026.png](unhas-artisticas-alongadas-026.png)
+- [unhas-artisticas-alongadas-027.png](unhas-artisticas-alongadas-027.png)
+- [unhas-artisticas-alongadas-028.png](unhas-artisticas-alongadas-028.png)
+- [unhas-artisticas-alongadas-029.png](unhas-artisticas-alongadas-029.png)
+- [unhas-artisticas-alongadas-030.png](unhas-artisticas-alongadas-030.png)
+- [unhas-artisticas-alongadas-031.png](unhas-artisticas-alongadas-031.png)
+- [unhas-artisticas-alongadas-032.png](unhas-artisticas-alongadas-032.png)
+- [unhas-artisticas-alongadas-033.png](unhas-artisticas-alongadas-033.png)
+- [unhas-artisticas-alongadas-034.png](unhas-artisticas-alongadas-034.png)

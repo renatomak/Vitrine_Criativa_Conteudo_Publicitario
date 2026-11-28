@@ -1,0 +1,27 @@
+Create a photorealistic vertical 9:16 men's fashion try-on video with a lively, dynamic pace. Use the mature man in the supplied white-background reference images as the identity reference: same face, salt-and-pepper hair and beard, eyeglasses, build, and proportions in every shot. The younger men in the product photos are garment references only; do not copy their identities.
+
+GARMENT CONSTRUCTION — APPLY TO EVERY COLOR AND EVERY FRAME
+The product is a solid-color, short-sleeve, slim-fit men's shirt with a low, narrow upright band collar (mandarin collar / gola padre). The collar has no pointed tips, no lapels, and no folded-down spread collar. It has a full-length center-front opening with one narrow vertical button placket and one row of small round buttons. Preserve the button placement, visible spacing, button color, and contrast from the corresponding reference image; do not impose one button color on all variants. The upper buttons may remain undone as shown, while the lower front stays buttoned.
+
+CRITICAL: THE SHIRT HAS NO CHEST POCKETS. Both chest panels must remain plain, uninterrupted fabric. No patch pocket, welt pocket, pocket opening, pocket flap, pocket outline, rectangular pocket stitching, or pocket-like shadow. This applies to the shirt being worn AND every shirt on a hanger, in every frame and at every angle. Do not add a pocket when the man moves or turns.
+
+Preserve the fitted shoulder seams, close-to-body torso silhouette, short sleeves ending on the upper arms, narrow sleeve-edge finish, and gently curved lower hem visible in the references. Keep the shirt untucked. Match the sleeve finish of the selected reference rather than inventing wide rolled cuffs, sleeve tabs, or straps. No long sleeves, polo collar, half-length henley opening, extra plackets, extra seams, logos, embroidery, prints, zippers, decorative trim, or additional garment features.
+
+Match the reference fabric's fine, subtly textured, predominantly matte surface and natural lightweight-looking drape. Do not turn it into glossy satin, denim, chunky linen, transparent fabric, or stretchy jersey. Fiber composition is unknown; reproduce the visual reference without inventing a material. Preserve the exact reference color under consistent neutral lighting, without hue shifts or artificial recoloring.
+
+COLOR AND REFERENCE PLAN
+Use one individual shot for each supplied mature-man shirt reference, in this order: burgundy, pale mint green, dark green, navy blue. The two navy product photos depict the same color option; do not treat them as different models. Black appears only in the younger-model product photo and is excluded from this four-look sequence. Use the product photos to check garment construction, never to replace the mature man's identity. Do not infer unseen back-panel details; keep turns limited to a front view and shallow three-quarter angles.
+
+SCENE AND ACTION
+Use a clean, realistic minimalist indoor setting, soft natural light, and a stationary front-facing smartphone camera at eye level. Frame the man so his collar, full shirt hem, upper thighs, hands, and final downward-pointing gesture remain visible. Keep the same background, exposure, camera position, eyeglasses, jeans, and identity throughout.
+
+He begins smiling toward the camera, already wearing the burgundy shirt, holding four reference shirts on individual hangers, two in each hand. Display only the four specified colors and the same pocket-free shirt construction. He briefly lifts and gently sways the hangers without tangling them, allowing the plain chest panels, band collars, and short sleeves to be seen. Fabric moves with natural gravity and believable folds.
+
+He brings the hanging shirts toward the lens until real fabric completely covers the frame. Make the transition cut only while the entire frame is covered. Reveal him wearing the burgundy shirt, with the hangers out of frame.
+
+Continue with separate try-on shots: pale mint green, dark green, then navy blue. Before EVERY change of shirt, he brings fabric directly over the lens until it fully covers the frame; cut only during complete coverage. Reveal the next color fully established. Budget enough time for these practical cover transitions. Never morph or recolor the shirt within a visible shot. Use brisk, natural gestures: lightly straighten the hem, touch the band collar, shift weight, and turn slightly to show the fit. Avoid pulling the chest fabric into shapes that resemble a pocket. Keep both chest panels clearly pocket-free throughout.
+
+In the final navy-blue shot, he smiles directly at the camera and deliberately points one index finger downward toward the bottom edge of the frame. Keep the hand clearly visible and anatomically correct, with the other fingers naturally curled. Hold the gesture long enough to read.
+
+QUALITY CONSTRAINTS
+Realistic anatomy, hands, buttonholes, seams, and fabric physics. Same man in every shot. No extra people, duplicated limbs, disappearing buttons, invented pockets, mid-shot color changes, clothing morphing, floating hangers, text, captions, logos, watermarks, or on-screen UI. Prioritize garment accuracy and clear full-coverage transitions over excessive speed. Reject any frame that introduces a chest pocket or changes the band collar into another collar style.

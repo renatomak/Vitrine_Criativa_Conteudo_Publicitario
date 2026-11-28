@@ -14,10 +14,10 @@ pastas com o mesmo ID são sinalizadas, sem consolidação automática.
 
 ## Organização atual do acervo
 
-Os cadastros existentes estão em `MAIA/` e `NANDA-SALES/`.
+Novos cadastros ficam em `MAIA/`, `Gustavo/` (produtos para homens) e `NANDA-SALES/`. O acervo atual também contém cadastros em `influencer-03/`, reconhecidos pelo catálogo.
 As referências das personagens estão em `MAIA/Maia-Fotos/` e
 `NANDA-SALES/Modelo-IA/`. O catálogo e o localizador reconhecem essas
-pastas e também a estrutura `produtos/maia/` e `produtos/nanda/`.
+pastas diretamente na raiz do projeto.
 Os caminhos existentes são preservados; a estrutura abaixo é a orientação
 para novos cadastros, conforme `AGENTS.md`.
 
@@ -25,9 +25,8 @@ para novos cadastros, conforme `AGENTS.md`.
 
 ```text
 .
-├── produtos/
-│   └── maia/ ou nanda/
-│       └── codigo-do-produto/
+├── MAIA/ ou Gustavo/ ou NANDA-SALES/
+│       └── id-nome-do-produto/
 │           ├── descricao-produto.txt
 │           ├── produto-01.webp
 │           ├── criativo-01.png
@@ -48,8 +47,8 @@ subpasta `imagens`.
 1. Antes de criar uma pasta, execute `scripts/localizar-produto.ps1` passando
    o link completo ou o título do anúncio. Se houver correspondência, revise a
    pasta indicada em vez de criar um novo cadastro.
-2. Escolha a influencer em `produtos/`: Maia para artigos de religiões de matriz africana e o acervo espiritual relacionado; Nanda para os demais produtos.
-3. Use o código do anúncio como nome da pasta, por exemplo `1737138048260933494`. Sem código conhecido, use um nome em kebab-case. Cadastros anteriores mantêm seus caminhos até solicitação de migração.
+2. Crie a pasta diretamente em `MAIA/` para artigos de Umbanda, demais religiões de matriz africana e acervo espiritual relacionado; use `Gustavo/` para produtos destinados a homens e `NANDA-SALES/` para os demais produtos.
+3. Use o ID do anúncio seguido de um nome descritivo em kebab-case, por exemplo `1735797063137593086-guia-ogum-cristal-azul-8mm`. Sem código conhecido, use um nome em kebab-case. Cadastros anteriores mantêm seus caminhos até solicitação de migração.
 4. Coloque as fotos, os criativos, as referências e a descrição diretamente
    nessa pasta.
 5. Quando o produto vier de uma loja, crie `produto.json` com o ID e o link
@@ -73,6 +72,7 @@ Exemplo de `produto.json`:
 {
   "nome": "Nome comercial do produto",
   "categoria": "categoria",
+  "personagem": "nanda",
   "aliases": ["Outro nome usado no anúncio"],
   "fontes": [
     {
@@ -87,9 +87,8 @@ Exemplo de `produto.json`:
 Exemplo:
 
 ```text
-produtos/
-└── nanda/
-    └── codigo-do-produto/
+NANDA-SALES/
+    └── id-nome-do-produto/
         ├── descricao-produto.txt
         ├── produto-01.webp
         ├── produto-02.webp
@@ -135,7 +134,7 @@ misturados às imagens principais do produto.
 - Duração padrão dos vídeos: **10 segundos**, salvo duração diferente solicitada pelo usuário.
 - Linguagem UGC cotidiana, menos comercial; evitar tom de vendedor, botões de compra e chamadas insistentes para o carrinho.
 - POV com movimento natural de câmera e mãos, demonstrando detalhes reais do produto.
-- Referências de redação e estrutura: arquivos em `referencias/direcao-criativos/`. Servem como referência; instruções específicas do usuário prevalecem, inclusive duração e tom.
+- Referências de redação e estrutura: arquivos em `direcao-criativos/`. Servem como referência; instruções específicas do usuário prevalecem, inclusive duração e tom.
 - As imagens-base para animação devem ficar sem tipografia; preservar produto, quantidade e características confirmadas.
 
 ## Descrições dos produtos
@@ -146,4 +145,6 @@ de anúncios.
 
 ## Referências de unhas
 
-A coleção possui 52 imagens organizadas. Consulte o [índice de unhas](referencias/unhas-artisticas-alongadas/README.md).
+A coleção atual possui 33 imagens. Consulte o [índice de unhas](unhas-artisticas-alongadas/README.md).
+
+

@@ -1,8 +1,15 @@
 # Catálogo de Produtos
 
-Total: **76 produtos**. Este arquivo é gerado por `scripts/atualizar-catalogo.ps1`.
+Total: **84 produtos**. Este arquivo é gerado por `scripts/atualizar-catalogo.ps1`.
 
 Use a busca deste arquivo para localizar um nome. Antes de cadastrar um anúncio, execute `scripts/localizar-produto.ps1` com o título ou link completo.
+
+## gustavo
+
+- [Camisa Social Masculina Gola Padre de Luxo Com Manga Curta Slim Fit e crepnho tecido](<Gustavo/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit>) — pasta: `1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit`; TikTok: `1731343547442890642`
+- [Kit 6 ou 10 unidades Cuecas Boxers de Microfibra Conforto e Alta Elasticidade](<Gustavo/1735828072724399111-kit-6-ou-10-cuecas-boxer-microfibra>) — pasta: `1735828072724399111-kit-6-ou-10-cuecas-boxer-microfibra`; TikTok: `1735828072724399111`
+- [Kit 5 Cueca Boxer Masculina Hype Man Microfibra Peças Sem Costura Confortável Respirável Premium Adulto](<Gustavo/1736226871723197581-kit-5-cuecas-boxer-hype-man-microfibra>) — pasta: `1736226871723197581-kit-5-cuecas-boxer-hype-man-microfibra`; TikTok: `1736226871723197581`
+- [Kit 10 Cuecas Boxer Dryfit Forro Em Algodão Antiodor](<Gustavo/1737106960745858654-kit-10-cuecas-boxer-dryfit-infinity>) — pasta: `1737106960745858654-kit-10-cuecas-boxer-dryfit-infinity`; TikTok: `1737106960745858654`
 
 ## influencer-03
 
@@ -10,8 +17,10 @@ Use a busca deste arquivo para localizar um nome. Antes de cadastrar um anúncio
 
 ## maia
 
+- [Colar Guia Pombagira Protetor Orixá Umbanda e Candomblé Com e Sem Firma](<MAIA/1733943215838496020-guia-com-pingente>) — pasta: `1733943215838496020-guia-com-pingente`; TikTok: `1733943215838496020`
 - [Banhos e Ervas na Força dos Orixás](<MAIA/1734189767118783667-banho-de-ervas>) — pasta: `1734189767118783667-banho-de-ervas`; TikTok: `1734189767118783667`
 - [Búzio Branco Aberto 30 Unidades Jogo de Búzios, Umbanda, Candomblé e Artesanato Maria Mariah](<MAIA/1734909017686902526-buzios-naturais-artesanato>) — pasta: `1734909017686902526-buzios-naturais-artesanato`; TikTok: `1734909017686902526`
+- [Fio de Ogum Cristal 8mm | Guia com Pingente no Cordonê | Umbanda Candomblé](<MAIA/1735797063137593086-guia-ogum-cristal-azul-8mm>) — pasta: `1735797063137593086-guia-ogum-cristal-azul-8mm`; TikTok: `1735797063137593086`
 - [kit 3 Alfazema de 1 L](<MAIA/1736184832898271096-kit-3-alfazema-1l>) — pasta: `1736184832898271096-kit-3-alfazema-1l`; TikTok: `1736184832898271096`
 - [Quadro Decorativo Orixás Iemanjá Oxum e Iansã Mosaico Sala Grande Envio Rápido Pronta Entrega](<MAIA/1736560719464400837-quadros-decorativos-orixas>) — pasta: `1736560719464400837-quadros-decorativos-orixas`; TikTok: `1736560719464400837`
 - [Alfazema de 1L Para Banhos e Limpeza de Ambiente](<MAIA/alfazema-1l-banhos-limpeza-ambiente>) — pasta: `alfazema-1l-banhos-limpeza-ambiente`; TikTok: `1736184794105939832`
@@ -32,6 +41,8 @@ Use a busca deste arquivo para localizar um nome. Antes de cadastrar um anúncio
 
 ## nanda
 
+- [Camisa Social Masculina Gola Padre de Luxo Com Manga Curta Slim Fit e crepnho tecido](<NANDA-SALES/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit>) — pasta: `1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit`; TikTok: `1731343547442890642`
+- [Kit Com 10 Cuecas Boxer Cotton Mash Masculina Box](<NANDA-SALES/1735290172348663579-kit-10-cuecas-boxer-cotton-mash>) — pasta: `1735290172348663579-kit-10-cuecas-boxer-cotton-mash`; TikTok: `1735290172348663579`
 - [Blusa Manga Longa Feminina Segunda Pele com Gola Alta](<NANDA-SALES/1736451832883480352-blusa-feminina-manga-longa-plus-size>) — pasta: `1736451832883480352-blusa-feminina-manga-longa-plus-size`; TikTok: `1736451832883480352`
 - [CALÇA FLARE BAILARINA FEMININA CINTURA ALTA EM SUPLEX PARA ACADEMIA, PILATES E USO DIÁRIO KARFOS - RP MODAS](<NANDA-SALES/1737138048260933494-calça-cintura-alta-academia>) — pasta: `1737138048260933494-calça-cintura-alta-academia`; TikTok: `1737138048260933494`
 - [365 Hábitos Simples e Poderosos](<NANDA-SALES/365-habitos-simples-e-poderosos>) — pasta: `365-habitos-simples-e-poderosos`; TikTok: `1732162539837097445`
@@ -91,8 +102,9 @@ Use a busca deste arquivo para localizar um nome. Antes de cadastrar um anúncio
 
 ## Alertas de organização
 
-- Títulos repetidos: **3 grupos**.
+- Títulos repetidos: **4 grupos**.
   - Banhos e Ervas na Força dos Orixás: `MAIA/1734189767118783667-banho-de-ervas`, `MAIA/banhos-e-ervas-na-forca-dos-orixas`
+  - Camisa Social Masculina Gola Padre de Luxo Com Manga Curta Slim Fit e crepnho tecido: `Gustavo/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit`, `NANDA-SALES/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit`
   - Kit 3, 2 ou 1 unidade Blusa Feminina Manga Longa Cacharrel Com Gola Alta Sueter Em Ribana Premium: `NANDA-SALES/blusa-feminina-manga-longa-gola-alta-ribana`, `NANDA-SALES/kit-1-2-3-blusas-cacharrel-gola-alta-ribana-premium`
   - KIT Calcinha Calçola Cintura Alta Lisa Redutora Luxo Lateral Larga Conforto Lingerie: `NANDA-SALES/kit-calcinha-calcola-cintura-alta-lisa-redutora`, `NANDA-SALES/kit-calcinha-cintura-alta-zero-culote`
 - Pastas fora do padrão kebab-case: **1**.
@@ -155,5 +167,6 @@ Use a busca deste arquivo para localizar um nome. Antes de cadastrar um anúncio
   - sutia nude sem costura formato u: `NANDA-SALES/sutia-nude-sem-costura-formato-u`
   - sutia sem costura bojo fixo zd618 independente: `NANDA-SALES/sutia-sem-costura-bojo-fixo-zd618-independente`
   - Tela Decorativa Grande Borboleta Rosa - 60cm x 90cm: `NANDA-SALES/tela-decorativa-borboleta-rosa-60x90cm`
+- ID em múltiplas pastas: `1731343547442890642` — Gustavo/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit, NANDA-SALES/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit
 - ID em múltiplas pastas: `1734189767118783667` — MAIA/1734189767118783667-banho-de-ervas, MAIA/banhos-e-ervas-na-forca-dos-orixas
 - ID em múltiplas pastas: `1736451832883480352` — NANDA-SALES/1736451832883480352-blusa-feminina-manga-longa-plus-size, NANDA-SALES/blusa-segunda-pele-canelada-gola-alta-slim-mid-plus-size
