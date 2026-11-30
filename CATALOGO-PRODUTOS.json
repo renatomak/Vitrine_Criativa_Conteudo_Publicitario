@@ -14,6 +14,75 @@
     "Categoria": "moda-masculina"
   },
   {
+    "Personagem": "gustavo",
+    "Pasta": "1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit",
+    "Titulo": "Camisa Social Masculina Gola Padre de Luxo Com Manga Curta Slim Fit e crepnho tecido",
+    "CaminhoRelativo": "Gustavo/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit",
+    "TemDescricao": true,
+    "TikTokId": "1731343547442890642",
+    "Aliases": [
+      "Camisa masculina gola padre",
+      "Camisa social manga curta slim fit",
+      "Camisa gola padre tecido crepnho"
+    ],
+    "Categoria": "moda-masculina"
+  },
+  {
+    "Personagem": "gustavo",
+    "Pasta": "1735828072724399111-kit-6-ou-10-cuecas-boxer-microfibra",
+    "Titulo": "Kit 6 ou 10 unidades Cuecas Boxers de Microfibra Conforto e Alta Elasticidade",
+    "CaminhoRelativo": "Gustavo/1735828072724399111-kit-6-ou-10-cuecas-boxer-microfibra",
+    "TemDescricao": true,
+    "TikTokId": "1735828072724399111",
+    "Aliases": [
+      "Kit 6 cuecas boxer microfibra",
+      "Kit 10 cuecas boxer microfibra",
+      "Cuecas boxer cós MEN"
+    ],
+    "Categoria": "moda-masculina"
+  },
+  {
+    "Personagem": "gustavo",
+    "Pasta": "1736226871723197581-kit-5-cuecas-boxer-hype-man-microfibra",
+    "Titulo": "Kit 5 Cueca Boxer Masculina Hype Man Microfibra Peças Sem Costura Confortável Respirável Premium Adulto",
+    "CaminhoRelativo": "Gustavo/1736226871723197581-kit-5-cuecas-boxer-hype-man-microfibra",
+    "TemDescricao": true,
+    "TikTokId": "1736226871723197581",
+    "Aliases": [
+      "Kit 5 cuecas Hype Man",
+      "Cueca boxer Hype Man microfibra"
+    ],
+    "Categoria": "moda-masculina"
+  },
+  {
+    "Personagem": "gustavo",
+    "Pasta": "1737106960745858654-kit-10-cuecas-boxer-dryfit-infinity",
+    "Titulo": "Kit 10 Cuecas Boxer Dryfit Forro Em Algodão Antiodor",
+    "CaminhoRelativo": "Gustavo/1737106960745858654-kit-10-cuecas-boxer-dryfit-infinity",
+    "TemDescricao": true,
+    "TikTokId": "1737106960745858654",
+    "Aliases": [
+      "Kit 10 cuecas boxer Infinity",
+      "Cuecas Infinity Dry Fit Premium",
+      "Kit 5 cuecas boxer dry fit"
+    ],
+    "Categoria": "moda-masculina"
+  },
+  {
+    "Personagem": "maia",
+    "Pasta": "1733943215838496020-guia-com-pingente",
+    "Titulo": "Colar Guia Pombagira Protetor Orixá Umbanda e Candomblé Com e Sem Firma",
+    "CaminhoRelativo": "MAIA/1733943215838496020-guia-com-pingente",
+    "TemDescricao": true,
+    "TikTokId": "1733943215838496020",
+    "Aliases": [
+      "Guia Pombagira vermelha e preta",
+      "Guia de Orixás com firma ou sem firma",
+      "Colar guia LU & MO Store"
+    ],
+    "Categoria": "Artigos religiosos / Guias de Umbanda e Candomblé"
+  },
+  {
     "Personagem": "maia",
     "Pasta": "1734189767118783667-banho-de-ervas",
     "Titulo": "Banhos e Ervas na Força dos Orixás",
@@ -37,6 +106,20 @@
       null
     ],
     "Categoria": ""
+  },
+  {
+    "Personagem": "maia",
+    "Pasta": "1735797063137593086-guia-ogum-cristal-azul-8mm",
+    "Titulo": "Fio de Ogum Cristal 8mm | Guia com Pingente no Cordonê | Umbanda Candomblé",
+    "CaminhoRelativo": "MAIA/1735797063137593086-guia-ogum-cristal-azul-8mm",
+    "TemDescricao": true,
+    "TikTokId": "1735797063137593086",
+    "Aliases": [
+      "Guia de Ogum cristal azul 8mm",
+      "Fio de Ogum com pingente de espada",
+      "Guia azul no cordonê"
+    ],
+    "Categoria": "Artigos religiosos / Guias de Umbanda e Candomblé"
   },
   {
     "Personagem": "maia",
@@ -249,14 +332,29 @@
   },
   {
     "Personagem": "nanda",
-    "Pasta": "1734222180790994828-kit-cuecas-slip",
-    "Titulo": "KIt 10 Cuecas Masculina Básica Slip Algodão",
-    "CaminhoRelativo": "NANDA-SALES/1734222180790994828-kit-cuecas-slip",
+    "Pasta": "1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit",
+    "Titulo": "Camisa Social Masculina Gola Padre de Luxo Com Manga Curta Slim Fit e crepnho tecido",
+    "CaminhoRelativo": "NANDA-SALES/1731343547442890642-camisa-social-masculina-gola-padre-manga-curta-slim-fit",
     "TemDescricao": true,
-    "TikTokId": "1734222180790994828",
+    "TikTokId": "1731343547442890642",
     "Aliases": [
-      "Kit 10 Cuecas Masculina Básica Slip Algodão",
-      "Kit 10 cuecas masculinas slip de algodão"
+      "Camisa masculina gola padre",
+      "Camisa social manga curta slim fit",
+      "Camisa gola padre tecido crepnho"
+    ],
+    "Categoria": "moda-masculina"
+  },
+  {
+    "Personagem": "nanda",
+    "Pasta": "1735290172348663579-kit-10-cuecas-boxer-cotton-mash",
+    "Titulo": "Kit Com 10 Cuecas Boxer Cotton Mash Masculina Box",
+    "CaminhoRelativo": "NANDA-SALES/1735290172348663579-kit-10-cuecas-boxer-cotton-mash",
+    "TemDescricao": true,
+    "TikTokId": "1735290172348663579",
+    "Aliases": [
+      "Kit 10 cuecas Mash",
+      "Kit com 10 Cuecas Boxer Cotton Mash Ref. 110.20",
+      "Cueca Mash boxer curta cotton"
     ],
     "Categoria": "moda-masculina"
   },

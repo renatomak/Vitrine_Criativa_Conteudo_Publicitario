@@ -1,0 +1,33 @@
+{
+  "nome": "Kit 10 Cuecas Boxer Dryfit Forro Em Algodão Antiodor",
+  "categoria": "moda-masculina",
+  "personagem": "gustavo",
+  "aliases": [
+    "Kit 10 cuecas boxer Infinity",
+    "Cuecas Infinity Dry Fit Premium",
+    "Kit 5 cuecas boxer dry fit"
+  ],
+  "marca": "Infinity",
+  "quantidade": 10,
+  "quantidades_disponiveis": [
+    10,
+    5
+  ],
+  "composicao": {
+    "forro_interno": "100% algodão",
+    "tecido_principal": "92% poliéster e 8% elastano"
+  },
+  "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+  ],
+  "fontes": [
+    {
+      "plataforma": "tiktok-shop",
+      "produto_id": "1737106960745858654",
+      "url": "https://shop.tiktok.com/br/pdp/1737106960745858654"
+    }
+  ]
+}
